@@ -1,0 +1,253 @@
+/* ზოგადი სტილები */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Sylfaen', 'BPG Arial', Georgia, serif;
+    line-height: 1.6;
+    background-color: #f4f1ed;
+    color: #2c2c2c;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #8b2e2e 0%, #a64545 100%);
+    color: #f9f6f2;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header img {
+    border-radius: 50%;
+    border: 5px solid #d4af37;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Navigation */
+nav ol {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+nav ol li {
+    background-color: #d4af37;
+    color: #2c2c2c;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+
+nav ol li:hover {
+    background-color: #f9f6f2;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* კატეგორიები */
+.kategoriebi {
+    background-color: #e8e3db;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 1200px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.kategoriebi ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.kategoriebi ul li {
+    background-color: #8b2e2e;
+    color: #f9f6f2;
+    padding: 15px 30px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.kategoriebi ul li:hover {
+    background-color: #a64545;
+    transform: scale(1.05);
+}
+
+/* Section და Article */
+section {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+article div {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+}
+
+/* სათაურები */
+h2, h3, h4, h5 {
+    color: #8b2e2e;
+    margin: 25px 0 15px 0;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #d4af37;
+}
+
+h2 { font-size: 2em; }
+h3 { font-size: 1.7em; }
+h4 { font-size: 1.5em; }
+h5 { font-size: 1.3em; }
+
+/* პარაგრაფები */
+p {
+    margin-bottom: 15px;
+    text-align: justify;
+    color: #3a3a3a;
+}
+
+/* Blockquote */
+blockquote {
+    background-color: #f9f6f2;
+    border-left: 5px solid #d4af37;
+    padding: 20px;
+    margin: 20px 0;
+    font-style: italic;
+    color: #4a4a4a;
+}
+
+sup {
+    display: block;
+    margin-top: 15px;
+    font-size: 0.9em;
+    color: #666;
+}
+
+/* Pre ელემენტი */
+pre {
+    background-color: #e8e3db;
+    padding: 20px;
+    border-radius: 8px;
+    overflow-x: auto;
+    margin: 20px 0;
+}
+
+pre p {
+    white-space: pre-wrap;
+    font-family: 'Sylfaen', Georgia, serif;
+}
+
+span, em {
+    display: block;
+    margin-top: 10px;
+    color: #5a5a5a;
+}
+
+/* სურათები */
+img {
+    display: block;
+    margin: 20px auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.03);
+}
+
+figure {
+    text-align: center;
+    margin: 25px 0;
+}
+
+/* Aside */
+aside {
+    background-color: #f9f6f2;
+    border: 2px solid #d4af37;
+    padding: 25px;
+    border-radius: 8px;
+    margin: 25px 0;
+}
+
+q {
+    display: block;
+    margin: 15px 0;
+    padding-left: 20px;
+    border-left: 3px solid #8b2e2e;
+    font-style: italic;
+}
+
+sub {
+    display: block;
+    margin-top: 15px;
+    font-size: 0.95em;
+    color: #666;
+}
+
+/* Footer */
+footer {
+    background: linear-gradient(135deg, #8b2e2e 0%, #a64545 100%);
+    color: #f9f6f2;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 50px;
+}
+
+footer h6 {
+    font-size: 1.5em;
+    margin-bottom: 15px;
+}
+
+abbr {
+    color: #d4af37;
+    text-decoration: none;
+    cursor: help;
+}
+
+footer p {
+    margin: 5px 0;
+    color: #f9f6f2;
+    text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.8em;
+    }
+    
+    nav ol {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .kategoriebi ul {
+        flex-direction: column;
+    }
+    
+    article div {
+        padding: 20px;
+    }
+}
